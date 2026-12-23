@@ -1,30 +1,30 @@
 class Eksdemo < Formula
   desc "Easy button for learning, testing and demoing Amazon EKS (maintained fork)"
   homepage "https://github.com/brunokktro/eksdemo"
-  version "0.25.0"
+  version "0.25.1"
   license "MIT-0"
 
   depends_on "eksctl"
 
   on_macos do
     on_arm do
-      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.0/eksdemo_Darwin_arm64.tar.gz"
-      sha256 "e04443b2c4db055b83dfa25d8af63c6be35a19d6f84d490fa9952b5c0589f36c"
+      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.1/eksdemo_Darwin_arm64.tar.gz"
+      sha256 "b27a4829c186db175ca69d6d8c20f53d63c751b0633df82d178d0dcb6a4291c0"
     end
     on_intel do
-      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.0/eksdemo_Darwin_x86_64.tar.gz"
-      sha256 "7d81d6b0e2b5d280b4cb724a41fd1778005f7b4b5f53896a73dc44e78f88ac59"
+      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.1/eksdemo_Darwin_x86_64.tar.gz"
+      sha256 "58426db3092fb31e4481637ab9544d8900c665b6f4d9fad29812be6f238df699"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.0/eksdemo_Linux_arm64.tar.gz"
-      sha256 "2193f1af5cd20a23a1fcc94c8eeb2d16bb203d9a17a94e3765eeec40cab799e7"
+      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.1/eksdemo_Linux_arm64.tar.gz"
+      sha256 "b26f3748de937de5c74e2d3df9acb5780e6acc54cf0880b709aa1cd346ae9e2f"
     end
     on_intel do
-      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.0/eksdemo_Linux_x86_64.tar.gz"
-      sha256 "a556d5fa88ef787f60de3e539ecb44675695ffe9cf1d9ba55271e24c1d1f47b3"
+      url "https://github.com/brunokktro/eksdemo/releases/download/v0.25.1/eksdemo_Linux_x86_64.tar.gz"
+      sha256 "02b0b06b36dd9e3edfa07149b48df89d44bba2a2927e3bd2ab0d715ccc95aec1"
     end
   end
 
